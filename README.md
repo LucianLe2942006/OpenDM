@@ -2,10 +2,12 @@
 
 **OpenDM** (`v1.0.1`) là trình quản lý tải xuống (Download Manager) viết hoàn toàn từ đầu bằng **C++17 + Win32 API thuần** (`WinHTTP`, `CNG BCrypt`, `Common Controls`), mang phong cách giao diện cổ điển quen thuộc với tông màu Cobalt Blue đặc trưng và tối ưu siêu nhẹ (~15 MB RAM) để chạy mượt từ **Intel Pentium 4 (32-bit x86 + SSE2)** đến các hệ thống **Windows 64-bit** hiện đại.
 
-> **Bản quyền & Quyền chỉnh sửa mã nguồn (No Open-Source License — All Rights Reserved)**
-> - Kho mã nguồn này **không đính kèm bất kỳ giấy phép mã nguồn mở (License) nào**. Mọi quyền sở hữu trí tuệ đều được bảo lưu ([NOTICE.md](NOTICE.md)).
-> - Bạn có thể xem mã nguồn hoặc tải các bản phát hành chính thức từ mục **Releases** để dùng cá nhân, phi thương mại.
-> - **Quyền chỉnh sửa mã nguồn:** Chỉ chủ sở hữu và **những cộng tác viên (Collaborators) được mời trực tiếp vào repository** mới có quyền chỉnh sửa, push hoặc cập nhật mã nguồn. Mọi hành vi phân phối lại, thương mại hóa hoặc sửa đổi trái phép đều không được phép.
+> **Giấy phép & Bản quyền (`PolyForm Noncommercial License 1.0.0`)**
+> - Kho mã nguồn này được cấp phép theo **[PolyForm Noncommercial License 1.0.0](LICENSE)** (`SPDX: PolyForm-Noncommercial-1.0.0`).
+> - **Cấm bán & sử dụng thương mại:** Mọi hành vi **bán**, thương mại hóa hoặc phân phối vì mục đích thương mại (kể cả bản gốc hay bản đã sửa đổi) đều **bị cấm và vi phạm bản quyền**.
+> - **Chỉnh sửa phải ghi nguồn (Credit):** Bạn được phép tải, sử dụng phi thương mại, chỉnh sửa và chia sẻ lại phi thương mại với điều kiện **bắt buộc giữ nguyên** tệp [LICENSE](LICENSE) và dòng ghi công:
+>   `Required Notice: Copyright (c) 2026 Le Nhut Huy — OpenDM (https://github.com/LucianLe2942006/OpenDM)`
+> - **Quyền sửa đổi trực tiếp trên repo gốc:** Chỉ chủ sở hữu và **những cộng tác viên (Collaborators) được mời trực tiếp** mới có quyền chỉnh sửa hoặc push vào nhánh `main`. Xem chi tiết tại [NOTICE.md](NOTICE.md).
 
 ---
 
@@ -96,8 +98,8 @@ build\x86\OpenDM.exe --smoke-test
 
 ---
 
-## Đóng góp & Quyền truy cập mã nguồn
+## Đóng góp, Ghi công & Quyền truy cập mã nguồn
 
-- Repository này **không sử dụng giấy phép mã nguồn mở** (`No License / All Rights Reserved`).
-- Nhánh mặc định `main` được bảo vệ; **chỉ chủ sở hữu và các Collaborator được mời trực tiếp** qua GitHub mới có quyền chỉnh sửa, tạo thay đổi hoặc hợp nhất mã nguồn.
-- Không chấp nhận Pull Request chỉnh sửa code từ tài khoản chưa được mời làm cộng tác viên. Vui lòng xem thêm điều khoản tại [NOTICE.md](NOTICE.md).
+- Dự án phát hành theo **[PolyForm Noncommercial License 1.0.0](LICENSE)** (**phi thương mại** — không cho phép bán, bắt buộc giữ dòng credit `Required Notice:` trong [NOTICE.md](NOTICE.md) khi chia sẻ hoặc chỉnh sửa).
+- Nhánh mặc định `main` được bảo vệ; **chỉ chủ sở hữu và các Collaborator được mời trực tiếp** qua GitHub mới có quyền chỉnh sửa hoặc hợp nhất code vào repository này.
+- Mọi đóng góp từ bên ngoài nếu chưa được mời làm cộng tác viên sẽ không được merge trực tiếp. Xem đầy đủ điều khoản tại [LICENSE](LICENSE) và [NOTICE.md](NOTICE.md).
