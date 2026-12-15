@@ -1,0 +1,13 @@
+tools/
+build/
+data/
+*.o
+*.res
+*.exe
+*.part
+*.tmp
+__pycache__/
+.vs/
+.vscode/
+graphify-out/
+.impeccable/

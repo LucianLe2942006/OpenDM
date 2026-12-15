@@ -1,0 +1,48 @@
+{
+  "manifest_version": 3,
+  "name": "OpenDM Integration",
+  "version": "1.0.1",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAt7zqe8mvz5e61shf8oMmPz7hlhjWdkPG3tmmKoY8qm+LAYHEfr0GZge413Ir8/F3IbrzT0VlwQVyrTtgjdRoNUvxjGBvVNQx7A63tqmCTR3nitTMeLQo3Jjy6YJkrAGTUcEPG9sAiEIu/aM8PVfgsncpIRfUpPtbWNtouPeh+7FPW3Ttpl6+Sn60gmMk2LmJ+lVvC7xrKhd55wvb8gsgZ7Nzzs5Bie0qZOpM6LQupbKLk8z7lBj44zxPN6pN9cnwWqX8RqA9Y2L7b/sgzE1C1LZf2IkB3f4J5BjnBcrMxGBUFuRDO9ljVQ8q5Okr9HwUZXOIm3cK9gSQVSsQRGTCMQIDAQAB",
+  "description": "Send browser downloads and detected media streams directly to OpenDM.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "opendm@local",
+      "strict_min_version": "109.0"
+    }
+  },
+  "permissions": [
+    "cookies",
+    "downloads",
+    "webRequest",
+    "contextMenus",
+    "nativeMessaging",
+    "storage",
+    "tabs",
+    "scripting"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png"
+    }
+  }
+}
